@@ -1,0 +1,16 @@
+D:\python\New folder\gNet50-C#basics01\gNet50-C#basics01\obj\Debug\net10.0\gNet50-C#basics01.GeneratedMSBuildEditorConfig.editorconfig
+D:\python\New folder\gNet50-C#basics01\gNet50-C#basics01\obj\Debug\net10.0\gNet50-C#basics01.AssemblyInfoInputs.cache
+D:\python\New folder\gNet50-C#basics01\gNet50-C#basics01\obj\Debug\net10.0\gNet50-C#basics01.AssemblyInfo.cs
+D:\python\New folder\gNet50-C#basics01\gNet50-C#basics01\obj\Debug\net10.0\gNet50-C#basics01.csproj.CoreCompileInputs.cache
+D:\python\New folder\gNet50-C#basics01\gNet50-C#basics01\obj\Debug\net10.0\gNet50-C#basics01.sourcelink.json
+D:\python\New folder\gNet50-C#basics01\gNet50-C#basics01\bin\Debug\net10.0\gNet50-C#basics01.exe
+D:\python\New folder\gNet50-C#basics01\gNet50-C#basics01\bin\Debug\net10.0\gNet50-C#basics01.deps.json
+D:\python\New folder\gNet50-C#basics01\gNet50-C#basics01\bin\Debug\net10.0\gNet50-C#basics01.runtimeconfig.json
+D:\python\New folder\gNet50-C#basics01\gNet50-C#basics01\bin\Debug\net10.0\gNet50-C#basics01.dll
+D:\python\New folder\gNet50-C#basics01\gNet50-C#basics01\bin\Debug\net10.0\gNet50-C#basics01.pdb
+D:\python\New folder\gNet50-C#basics01\gNet50-C#basics01\obj\Debug\net10.0\gNet50-C#basics01.dll
+D:\python\New folder\gNet50-C#basics01\gNet50-C#basics01\obj\Debug\net10.0\refint\gNet50-C#basics01.dll
+D:\python\New folder\gNet50-C#basics01\gNet50-C#basics01\obj\Debug\net10.0\gNet50-C#basics01.pdb
+D:\python\New folder\gNet50-C#basics01\gNet50-C#basics01\obj\Debug\net10.0\gNet50-C#basics01.genruntimeconfig.cache
+D:\python\New folder\gNet50-C#basics01\gNet50-C#basics01\obj\Debug\net10.0\ref\gNet50-C#basics01.dll
+D:\python\New folder\gNet50-C#basics01\gNet50-C#basics01\obj\Debug\net10.0\gNet50-C.770132D2.Up2Date
